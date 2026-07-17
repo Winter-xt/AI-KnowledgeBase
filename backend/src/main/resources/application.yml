@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: safety-ai-kb
+  datasource:
+    url: jdbc:postgresql://localhost:5432/safety_ai_kb
+    username: safety_ai
+    password: safety_ai_password
+    driver-class-name: org.postgresql.Driver
+  data:
+    redis:
+      host: localhost
+      port: 6379
+  sql:
+    init:
+      mode: never
+
+server:
+  port: 8080
